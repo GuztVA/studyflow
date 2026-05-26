@@ -1,0 +1,165 @@
+/* Flashcard 3D */
+.perspective-1000 {
+  perspective: 1000px;
+}
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+.backface-hidden {
+  backface-visibility: hidden;
+}
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+.flashcard-back {
+  transform: rotateY(180deg);
+}
+#flashcardInner.flipped {
+  transform: rotateY(180deg);
+}
+
+/* Navigation */
+.nav-btn {
+  color: #6b7280;
+}
+.nav-btn:hover {
+  background: #f3f4f6;
+  color: #374151;
+}
+.dark .nav-btn:hover {
+  background: #1f2937;
+  color: #d1d5db;
+}
+.nav-btn.active {
+  background: linear-gradient(135deg, #eef2ff, #ede9fe);
+  color: #4f46e5;
+}
+.dark .nav-btn.active {
+  background: linear-gradient(135deg, rgba(99,102,241,0.15), rgba(139,92,246,0.15));
+  color: #a5b4fc;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 3px;
+}
+.dark ::-webkit-scrollbar-thumb {
+  background: #374151;
+}
+
+/* Timeline */
+.timeline-item {
+  position: relative;
+  padding-left: 2rem;
+}
+.timeline-item::before {
+  content: '';
+  position: absolute;
+  left: 0.4rem;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: #e5e7eb;
+}
+.dark .timeline-item::before {
+  background: #374151;
+}
+.timeline-item:last-child::before {
+  display: none;
+}
+.timeline-dot {
+  position: absolute;
+  left: 0;
+  top: 0.35rem;
+  width: 0.85rem;
+  height: 0.85rem;
+  border-radius: 50%;
+  border: 2px solid white;
+  z-index: 1;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.page-section:not(.hidden) {
+  animation: fadeInUp 0.4s ease-out;
+}
+
+/* Print */
+@media print {
+  aside, header, .no-print {
+    display: none !important;
+  }
+  .lg\:ml-72 {
+    margin-left: 0 !important;
+  }
+}
+
+/* Day selector active */
+.day-btn.active {
+  border-color: #6366f1;
+  background: #eef2ff;
+  color: #4f46e5;
+}
+.dark .day-btn.active {
+  background: rgba(99,102,241,0.2);
+  color: #a5b4fc;
+}
+
+/* Rev day btn active */
+.rev-day-btn.active {
+  background: linear-gradient(135deg, #eef2ff, #ede9fe) !important;
+  color: #4f46e5 !important;
+}
+.dark .rev-day-btn.active {
+  background: linear-gradient(135deg, rgba(99,102,241,0.15), rgba(139,92,246,0.15)) !important;
+  color: #a5b4fc !important;
+}
+
+/* Smooth transitions for theme */
+* {
+  transition-property: background-color, border-color, color;
+  transition-duration: 0.2s;
+}
+
+/* Checkbox style */
+.custom-check {
+  appearance: none;
+  width: 1.25rem;
+  height: 1.25rem;
+  border: 2px solid #d1d5db;
+  border-radius: 0.375rem;
+  cursor: pointer;
+  position: relative;
+  flex-shrink: 0;
+}
+.custom-check:checked {
+  background: #6366f1;
+  border-color: #6366f1;
+}
+.custom-check:checked::after {
+  content: '✓';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size: 0.75rem;
+  font-weight: bold;
+}

@@ -1,0 +1,101 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+body {
+    background: #0d0f17;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.card {
+    background: #131620;
+    padding: 40px;
+    width: 380px;
+    border-radius: 22px;
+    text-align: center;
+    box-shadow: 0 0 20px #8c52ff20;
+    border: 1px solid #2a2f40;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 700;
+    background: linear-gradient(90deg, #8c52ff, #4e9fff, #3fff8f);
+    -webkit-background-clip: text;
+    color: transparent;
+    margin-bottom: 15px;
+}
+
+h2 {
+    font-size: 20px;
+    margin-bottom: 25px;
+    color: #d7d9e0;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    background: #1b1f2b;
+    color: #fff;
+    font-size: 15px;
+    border: 1px solid #2f3448;
+    transition: 0.2s;
+}
+
+input:focus {
+    border-color: #8c52ff;
+    box-shadow: 0 0 10px #8c52ff60;
+}
+
+button {
+    padding: 14px;
+    margin-top: 5px;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    cursor: pointer;
+    background: linear-gradient(90deg, #8c52ff, #4e9fff, #3fff8f);
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+button:hover {
+    filter: brightness(1.1);
+    box-shadow: 0 0 15px #8c52ff70;
+}
+
+.login {
+    margin-top: 18px;
+    font-size: 14px;
+}
+
+.login a {
+    color: #4e9fff;
+    text-decoration: none;
+}
+
+.login a:hover {
+    text-decoration: underline;
+}
